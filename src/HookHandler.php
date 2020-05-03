@@ -41,5 +41,4 @@ abstract class HookHandler implements Handler
             $this->codeDeploy->putLifecycleEventHookExecutionStatus($input);
         }
     }
-
 }
