@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Tests\Happyr\BredHookHandler\Unit;
+namespace Tests\Happyr\BrefHookHandler\Unit;
 
 use AsyncAws\Core\Test\ResultMockFactory;
 use AsyncAws\Lambda\LambdaClient;
 use AsyncAws\Lambda\Result\InvocationResponse;
-use Happyr\BredHookHandler\ApiGatewayFaker;
+use Happyr\BrefHookHandler\ApiGatewayFaker;
 use PHPUnit\Framework\TestCase;
 
 class ApiGatewayFakerTest extends TestCase

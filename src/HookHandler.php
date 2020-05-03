@@ -1,6 +1,6 @@
 <?php
 
-namespace Happyr\BredHookHandler;
+namespace Happyr\BrefHookHandler;
 
 use AsyncAws\CodeDeploy\CodeDeployClient;
 use Bref\Context\Context;

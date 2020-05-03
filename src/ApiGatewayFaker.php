@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Happyr\BredHookHandler;
+namespace Happyr\BrefHookHandler;
 
 use AsyncAws\Lambda\LambdaClient;
 use Bref\Lambda\InvocationFailed;
