@@ -36,11 +36,14 @@ class ApiGatewayResponse
         $this->url = $url;
     }
 
-    public function assertStatusCode(int $expected)
+    public function getResult(): InvocationResult
     {
-        if ($expected !== $this->payload['statusCode']) {
-            throw AssertionFailed::create('URL "%s" did not response with HTTP status code "%d"', $this->url, $expected);
-        }
+        return $this->result;
+    }
+
+    public function getPayload(): array
+    {
+        return $this->payload;
     }
 
     public function getBody(): string
@@ -55,6 +58,13 @@ class ApiGatewayResponse
         }
 
         return $this->body = $requestBody;
+    }
+
+    public function assertStatusCode(int $expected)
+    {
+        if ($expected !== $this->payload['statusCode']) {
+            throw AssertionFailed::create('URL "%s" did not response with HTTP status code "%d"', $this->url, $expected);
+        }
     }
 
     public function assertBodyContains(string $string)
