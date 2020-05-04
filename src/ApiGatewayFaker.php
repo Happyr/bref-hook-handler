@@ -20,7 +20,7 @@ class ApiGatewayFaker
     private $functionName;
     private $baseUri;
 
-    public function __construct(string $functionName, ?LambdaClient $lambdaClient = null, ?string $baseUri = null)
+    public function __construct(string $functionName, ?string $baseUri = null, ?LambdaClient $lambdaClient = null)
     {
         $this->functionName = $functionName;
         $this->lambda = $lambdaClient ?? new LambdaClient();
