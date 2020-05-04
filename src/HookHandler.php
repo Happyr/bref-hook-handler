@@ -46,5 +46,4 @@ abstract class HookHandler implements Handler
     {
         return $this->codeDeploy ?? $this->codeDeploy = new CodeDeployClient();
     }
-
 }
