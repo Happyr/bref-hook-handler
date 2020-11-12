@@ -6,7 +6,7 @@ use AsyncAws\CodeDeploy\CodeDeployClient;
 use Bref\Context\Context;
 use Bref\Event\Handler;
 use Happyr\BrefHookHandler\Exception\AssertionFailed;
-use Symfony\Component\Console\Application;
+use Symfony\Bundle\FrameworkBundle\Console\Application;
 use Symfony\Component\Console\Input\ArrayInput;
 use Symfony\Component\Console\Output\NullOutput;
 use Symfony\Component\HttpKernel\KernelInterface;
